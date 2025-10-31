@@ -28,14 +28,12 @@ if "social_links" in data:
 env = Environment(loader=FileSystemLoader("."), autoescape=True)
 index_template = env.get_template("index_template.html")
 resume_template = env.get_template("resume_template.html")
+lebenslauf_template = env.get_template("lebenslauf_template.html")
 
 # Render the template with the data
 html_output = index_template.render(**data)
 resume_output = resume_template.render(**data)
-
-# This is equivalent to...
-# html_output = index_template.render(name=data["name"], label=data["label"]...)
-# resume_output = resume_template.render(name=data["name"], label=data["label"]...)
+lebenslauf_output = lebenslauf_template.render(**data)
 
 # Write the output to an HTML file
 with Path("index.html").open("w", encoding="utf-8") as f:
@@ -43,5 +41,8 @@ with Path("index.html").open("w", encoding="utf-8") as f:
 
 with Path("resume.html").open("w", encoding="utf-8") as f:
     f.write(resume_output)
+
+with Path("lebenslauf.html").open("w", encoding="utf-8") as f:
+    f.write(lebenslauf_output)
 
 print("HTML file generated successfully!")

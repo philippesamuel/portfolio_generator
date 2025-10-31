@@ -1,56 +1,87 @@
 {
-  "name": "Your Name",
-  "label": "Optional Label",
-  "image_path": "img/default-image.png",
+  "name": "Philippe Costa",
+  "label": "Chemieingenieur | Softwareentwickler",
+  "image_path": "https://avatars.githubusercontent.com/u/32560769",
   "contact": {
-    "email": "FirstLast@Sample.com",
-    "phone": "123-456-7890",
-    "location": "City, State, Country"
+    "email": "contact@philippecosta.com",
+    "phone": "+49 178 8260 592",
+    "location": "Berlin, Germany"
   },
   "summary": "A short summary of who you are, your background, experience, and interests to give visitors a quick introduction to you.",
   "base_url": "127.0.0.1:5500",
   "social_links": [
     {
-      "label": "Personal Website",
-      "url": "https://sample.com",
+      "label": "philippecosta.com",
+      "url": "https://philippecosta.com",
       "svg_path": "img/globe.svg"
     },
     {
-      "label": "First Social",
-      "url": "https://sample.com",
+      "label": "in/santosdacosta",
+      "url": "https://linkedin.com/in/santosdacosta",
       "svg_path": "img/linkedin.svg"
     },
     {
-      "label": "Second Social",
-      "url": "https://sample.com",
+      "label": "philippesamuel",
+      "url": "https://github.com/philippesamuel",
       "svg_path": "img/github.svg"
     }
   ],
   "work_experience": [
     {
-      "company": "Latest Job",
-      "position": "Position One",
-      "url": "https://sample.com",
-      "start_date": "01/01/2020",
-      "end_date": "Present",
-      "summary": "Short summary about present job and what the position entails",
+      "position": "Elternzeit",
+      "url": "",
+      "start_date": "07/2024",
+      "end_date": "heute",
+      "summary": "",
       "highlights": [
-        "First Duty of Current Job",
-        "Second Duty of Current Job",
-        "Third Duty of Current Job"
       ]
     },
     {
-      "company": "Previous Job",
-      "position": "Position Two",
-      "url": "https://sample.com",
-      "start_date": "01/01/2010",
-      "end_date": "01/01/2020",
-      "summary": "Short summary about previous job and what that position entailed",
+      "company": "BASF Schwarzheide GmbH",
+      "position": "Junior Expert Digitalisierung",
+      "url": "https://basf.com",
+      "start_date": "07/2022",
+      "end_date": "06/2024",
+      "summary": "",
       "highlights": [
-        "First Duty of Previous Job",
-        "Second Duty of Previous Job",
-        "Third Duty of Previous Job"
+        "Weiterentwicklung einer ETL-Pipeline zur Berechnung von chemischen Ausbeuten bei der Herstellung von Pflanzenschutzmitteln (F500, Epoxyconazol): Performance des Codes um 200 % verbessert",
+        "Sicherstellung von Codequalität durch Unit- und Integrations-Tests",
+        "Verwendete Technologien: Python, FastAPI, Apache Airflow, Pandas, Pytest"
+      ]
+    },    
+    {
+      "company": "Selbstständig",
+      "position": "Python Developer",
+      "url": "",
+      "start_date": "09/2021",
+      "end_date": "06/2022",
+      "summary": "",
+      "highlights": [
+        "Übertragung eines Excel-Tools zur Finanzplanung von privaten Personen in eine Python-basierte Web-Applikation (Flask Backend)",
+        "Konzeptuelle Modellierung finanzieller Vorgänge wie: jährliche Bilanzierung von Verlusten anhand bestehender Assets"
+      ]
+    },
+    {
+      "company": "BASF Schwarzheide GmbH",
+      "position": "Masterand ESS/SD Digitalisierung",
+      "url": "https://basf.com",
+      "start_date": "09/2020",
+      "end_date": "05/2021",
+      "summary": "",
+      "highlights": [
+        "Implementierung eines Machine-Learning-Modells in Keras und TensorFlow"
+      ]
+    },
+    {
+      "company": "BASF Schwarzheide GmbH",
+      "position": "Praktikant ESS/SD Digitalisierung",
+      "url": "https://basf.com",
+      "start_date": "03/2020",
+      "end_date": "06/2020",
+      "summary": "",
+      "highlights": [
+        "Weiterentwicklung, Fehlerbehebung und Refactoring einer App zur Produktionsplanung einer Polyurethan-Dispersion-Anlage (PUD)",
+        "Datenerfassung und -analyse für die PUD-Anlage"
       ]
     }
   ],
@@ -134,27 +165,52 @@
   ],
   "education": [
     {
-      "institution": "Institution One",
-      "location": "Institution One Location",
-      "url": "https://sample.com",
-      "degrees": [
-        "Master of Science in Computer Science",
-        "Minor in Mathematics"
+      "institution": "Technische Universität Berlin",
+      "location": "Berlin, Germany",
+      "url": "https://tu.berlin",
+      "degree": "Master Chemieingenieurwesen",
+      "foci": [
+        "Dynamische Prozessmodellierung und Simulation verfahrenstechnischer Systeme",
+        "Numerische Methoden zur Lösung von Differential-Algebra-Systemen (DAE)",
+        "Untersuchung von Mehrphasensysteme",
+        "Computergestützte Anlagenplanung und Prozessoptimierung"
       ],
-      "honors": ["Outstanding Student Award", "Dean's List"],
-      "gpa_cumulative": "3.5",
-      "gpa_major": "4.0",
-      "graduation_date": "01/01/2005"
+      "highlighted_courses": [
+        {"name": "Prozess- und Anlagendynamik", "grade": "1,3"},
+        {"name": "MATLAB PAD", "grade": "1,3"},
+        {"name": "Computergestützte Anlagenplanung", "grade": "1,3"},
+        {"name": "Mehrphasenreaktionen", "grade": "1,7"}
+      ],
+      "final_thesis": "Improvement of Convergence of an Iterative Machine Learning Model for a Multi-batch Chemical Plant",
+      "final_grade": "1,3",
+      "start_date": "03/2018",
+      "graduation_date": "08/2021"
     },
     {
-      "institution": "Institution Two",
-      "location": "Institution Two Location",
-      "url": "https://sample.com",
-      "degrees": ["Bachelor of Science in Physics"],
-      "honors": ["Scholarship Recipient"],
-      "gpa_cumulative": "3.2",
-      "gpa_major": "3.9",
-      "graduation_date": "01/01/2000"
+      "institution": "Universidade Federal de Minas Gerais (UFMG)",
+      "location": "Belo Horizonte, Brasilien",
+      "url": "https://ufmg.br",
+      "degree": "Mathematische Methoden für Chemieingenieure",
+      "final_grade": "98 von 100 Punkten",
+      "start_date": "08/2017",
+      "graduation_date": "11/2017"
+    },
+    {
+      "institution": "Universidade Federal de Minas Gerais (UFMG)",
+      "location": "Belo Horizonte, Brasilien",
+      "url": "https://ufmg.br",
+      "degree": "Bachelor Chemieingenieurwesen",
+      "final_grade": "87,2 von 100 Punkten",
+      "start_date": "03/2011",
+      "graduation_date": "12/2016"
+    },
+    {
+      "institution": "Technische Universität Berlin (TU Berlin)",
+      "location": "Berlin, Germany",
+      "url": "https://tu.berlin",
+      "degree": "Auslandsjahr - Schwerpunkt: Qualitätswissenschaft",
+      "start_date": "03/2015",
+      "graduation_date": "02/2016"
     }
   ],
   "skills": [
@@ -168,6 +224,17 @@
       "proficiency": 80,
       "proficiency_label": "Proficiency Level"
     }
+  ],
+  "software": [
+    {"name": "MATLAB und Python"},
+    {"name": "CHEMCAD, MOSAICmodelling, DWSIM"},
+    {"name": "AVEVA™ E3D"},
+    {"name": "LaTeX"},
+    {"name": "Microsoft Office (Word, Excel, PowerPoint)"},
+    {"name": "PyCharm, VSCode, Jupyter Lab"},
+    {"name": "Git, GitLab, GitHub"},
+    {"name": "Docker"},
+    {"name": "SQL, PostgreSQL"}
   ],
   "interests": [
     {
@@ -201,12 +268,16 @@
   ],
   "languages": [
     {
-      "language": "English",
-      "fluency": "Native speaker"
+      "language": "Deutsch",
+      "fluency": "fließend (TestDaF C1)"
     },
     {
-      "language": "American Sign Language",
-      "fluency": "Professional Working Proficiency"
+      "language": "Englisch",
+      "fluency": "fließend"
+    },
+    {
+      "language": "Portuguiesisch",
+      "fluency": "Muttersprache"
     }
   ],
   "references": [

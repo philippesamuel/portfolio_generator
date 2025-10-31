@@ -94,9 +94,9 @@
                 <section>
                   <h3>
                     {% if job.url %}
-                      {{ job.position }} at <a href="{{ job.url }}">{{ job.company }}</a>
+                      {{ job.position }} <br> <em><a href="{{ job.url }}">{{ job.company }}</a></em>
                     {% else %}
-                      {{ job.position }} at {{ job.company }}
+                      {{ job.position }} <br> <em>{{ job.company }}</em>
                     {% endif %}
                   </h3>
                   {% if job.start_date and job.end_date %}
@@ -139,6 +139,16 @@
 
         <!-- Sidebar Section -->
         <aside>
+          {% if software %}
+            <section>
+              <h2 class="section-heading">Software</h2>
+              <ul>
+              <!-- <ul class="unstyled-list"> -->
+                {% for soft in software %}<li>{{ soft.name }}</li>{% endfor %}
+              </ul>
+            </section>
+          {% endif %}
+
           {% if languages %}
             <section>
               <h2 class="section-heading">Languages</h2>
@@ -153,7 +163,9 @@
             </section>
           {% endif %}
 
-          {% if volunteer_experience %}
+
+
+          <!-- {% if volunteer_experience %}
             <section>
               <h2 class="section-heading">Volunteer Experience</h2>
               {% for vol in volunteer_experience %}
@@ -177,7 +189,7 @@
                 </section>
               {% endfor %}
             </section>
-          {% endif %}
+          {% endif %} -->
         </aside>
       </div>
     </div>

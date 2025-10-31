@@ -1,3 +1,10 @@
+# /// script
+# requires-python = ">=3.13"
+# dependencies = [
+#     "jinja2==3.1.4",
+#     "markupsafe==3.0.2",
+# ]
+# ///
 import json
 from datetime import UTC, datetime
 from pathlib import Path
